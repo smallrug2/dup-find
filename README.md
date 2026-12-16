@@ -1,5 +1,4 @@
 # Duplicate File Finder (dup_find.py)
-Coded by: Muse Spark (Meta AI assistant)
 Curated by: smallrug2
 License: MIT (see LICENSE file)
 
@@ -27,5 +26,4 @@ Windows + Linux + Mac: yes.
 
 
 ## Credits
-- Coded by Muse Spark (Meta AI assistant) for smallrug2's open-source collection.
 - If this script helped you, a star on the repo is appreciated.
