@@ -25,6 +25,8 @@ import os
 import sys
 from pathlib import Path
 
+__version__ = "1.1.0"
+
 CHUNK = 1024 * 1024  # read 1 MiB at a time
 
 
@@ -64,6 +66,7 @@ def build_parser():
         description="Find duplicate files by size then SHA-256. "
                     "WARNING: --delete permanently deletes files (no trash)."
     )
+    p.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     p.add_argument("--dir", required=True, help="Root directory to scan.")
     p.add_argument("--min-kb", type=float, default=1,
                    help="Ignore files smaller than this (KB, default: %(default)s).")
